@@ -401,7 +401,7 @@
         // Okay this part is confusing as heck!
         // Currently found item
         "editor.findMatchBackground": "#ffb87ef8",
-        // Other Found Items int the document
+        // Other Found Items in the document
         "editor.findMatchHighlightBackground": "#CAD40F66",
         // WTF is this one for? I don't know
         "editor.findRangeHighlightBackground": "#eba82ace",
@@ -495,7 +495,7 @@
         "editorError.foreground": "#DC322F",
         "editorError.background": "#DC322F12",
 
-        // editor msic
+        // editor misc
         "editorWhitespace.foreground": "#93A1A180",
         "editorWidget.background": "#002B36",
         "editorWidget.border": "#0d3a58",
@@ -576,7 +576,7 @@
         "panel.border": "#fde001",
         "panel.dropBorder": "#fde001",
 
-        // "peekView
+        // peekView
         "peekView.border": "#fde001",
         "peekViewEditor.background": "#002B36",
         "peekViewEditor.matchHighlightBackground": "#002B3600",
@@ -696,5 +696,5 @@
         "welcomePage.tileBorder": "#002B36",
 
         "widget.shadow": "#00000026"
-    },
+    }
 }
